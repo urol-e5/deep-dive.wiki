@@ -1,4 +1,4 @@
-### _A.pulchra_
+## _A.pulchra_
 
 RNA-seq (trimmed):
 
@@ -10,7 +10,9 @@ RNA-seq (raw):
 
 - [https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/](https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/)
 
-### _P.evermanni_
+---
+
+## _P.evermanni_
 
 RNA-seq (trimmed):
 
@@ -22,7 +24,9 @@ RNA-seq (raw):
 
 - [https://owl.fish.washington.edu/nightingales/P_evermanni/30-789513166/](https://owl.fish.washington.edu/nightingales/P_evermanni/30-789513166/)
 
-### _P.meandrina_
+---
+
+## _P.meandrina_
 
 RNA-seq (trimmed):
 
@@ -34,7 +38,9 @@ RNA-seq (raw):
 
 - [https://owl.fish.washington.edu/nightingales/P_meandrina/30-789513166/](https://owl.fish.washington.edu/nightingales/P_meandrina/30-789513166/)
 
-### _P.verrucosa_
+---
+
+## _P.verrucosa_
 
 RNA-seq (trimmed):
 

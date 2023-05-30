@@ -2,37 +2,37 @@
 
 RNA-seq (trimmed):
 
-- []()
+- [https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/A_pulchra/trimmed/](https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/A_pulchra/trimmed/)
 
-  - [Trimming details]()
+    - [Trimming details](https://robertslab.github.io/sams-notebook/2023/05/19/FastQ-QC-and-Trimming-E5-Coral-RNA-seq-Data-for-A.pulchra-P.evermanni-and-P.meandrina-Using-FastQC-fastp-and-MultiQC-on-Mox.html)
 
 RNA-seq (raw):
 
-- []()
+- [https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/](https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/)
 
 ### _P.evermanni_
 
 RNA-seq (trimmed):
 
-- []()
+- [https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/P_evermanni/trimmed/](https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/P_evermanni/trimmed/)
 
-  - [Trimming details]()
+  - [Trimming details](https://robertslab.github.io/sams-notebook/2023/05/19/FastQ-QC-and-Trimming-E5-Coral-RNA-seq-Data-for-A.pulchra-P.evermanni-and-P.meandrina-Using-FastQC-fastp-and-MultiQC-on-Mox.html)
 
 RNA-seq (raw):
 
-- []()
+- [https://owl.fish.washington.edu/nightingales/P_evermanni/30-789513166/](https://owl.fish.washington.edu/nightingales/P_evermanni/30-789513166/)
 
 ### _P.meandrina_
 
 RNA-seq (trimmed):
 
-- []()
+- [https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/P_meandrina/trimmed/](https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/P_meandrina/trimmed/)
 
-  - [Trimming details]()
+  - [Trimming details](https://robertslab.github.io/sams-notebook/2023/05/19/FastQ-QC-and-Trimming-E5-Coral-RNA-seq-Data-for-A.pulchra-P.evermanni-and-P.meandrina-Using-FastQC-fastp-and-MultiQC-on-Mox.html)
 
 RNA-seq (raw):
 
-- []()
+- [https://owl.fish.washington.edu/nightingales/P_meandrina/30-789513166/](https://owl.fish.washington.edu/nightingales/P_meandrina/30-789513166/)
 
 ### _P.verrucosa_
 

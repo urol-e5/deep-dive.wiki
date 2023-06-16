@@ -53,12 +53,20 @@ sea also
 
 # Porites meandrina
 
+<img src="https://www.fisheries.noaa.gov/s3/styles/original/s3/dam-migration/640x427-coral_cauliflower_150_rrr.jpg" width="260">
+
+_[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/pocillopora-meandrina/)_
+Characters: Colonies are small upright bushes. Branches radiate from the initial point of growth. They are flattened, those in shallow water being curved when viewed from above. Verrucae are neat and uniform.
+Colour: Usually cream, green or pink.
+Similar Species: Pocillopora kelleheri. See also P. verrucosa, which has relatively prominent verrucae.
+Habitat: Shallow reef environments.
+Abundance: Common on exposed reef fronts, uncommon elsewhere.
 
 
 ## Genomic Resources
 
 
 
-- http://cyanophora.rutgers.edu/Pocillopora_meandrina/
+- <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
 ^^^ Need to make accessible ^^^

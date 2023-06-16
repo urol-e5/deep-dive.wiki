@@ -19,4 +19,4 @@ D) Acropora pulcra
 
 E) Porites evermanni
 
-F) Porites meandrina
+F) Pocillopora meandrina

@@ -59,12 +59,12 @@ md5
 GCF_013753865.1_Amil_v2.1_genomic.fna = e4491d2710f86311e53680c5ca23c232
 
 
-GCF_013753865.1_Amil_v2.1_genomic.gff - 
+GCF_013753865.1_Amil_v2.1_genomic.gff - http://gannet.fish.washington.edu/seashell/snaps/GCF_013753865.1_Amil_v2.1_genomic.gff
 
 md5
 GCF_013753865.1_Amil_v2.1_genomic.gff = eca0bae84f91c3264287f76afbe86189
 
-^^^ Need to make accessible ^^^
+
 
 
 # Porites evermanni

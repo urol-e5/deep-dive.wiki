@@ -1,11 +1,27 @@
 
 Here we will try to list out key species (corresponding to sub-efforts), describe the briefly and provide links to cononical genomic resources to use for analysis.
 
+A) Pocillopora verrocosa / meadrina?
+
 D) Acropora pulcra
 
 E) Porites evermanni
 
 F) Pocillopora meandrina
+
+
+# _Pocillopora verrocosa_ ????
+sub-effort A
+
+
+
+## Genomic Resources 
+
+- lncRNA gtf <https://raw.githubusercontent.com/course-fish546-2023/zach-lncRNA/main/output/merged_final_lncRNAs.gtf>
+
+- lncRNA fasta tbd
+
+
 
 
 ---

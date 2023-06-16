@@ -31,3 +31,34 @@ sea also
 
 ^^^ Need to make accessible ^^^
 
+
+# Porites evermanni
+
+
+_[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/porites-evermanni/)_
+Characters: Colonies are massive with a tendency to form columns. Tentacles are usually extended during the day.
+Colour: Usually mustard, sometimes brown.
+Similar Species: Readily distinguished by extended polyps giving colonies a distinctive colour and a furry appearance. Corallites are similar to those of Porites australiensis and P. columnaris.
+Habitat: Shallow protected reef environments, especially lagoons.
+Abundance: Usually uncommon.
+
+
+## Genomic Resources
+
+sea also 
+<https://github.com/urol-e5/deep-dive/issues/21>
+
+
+
+
+# Porites meandrina
+
+
+
+## Genomic Resources
+
+
+
+- http://cyanophora.rutgers.edu/Pocillopora_meandrina/
+
+^^^ Need to make accessible ^^^

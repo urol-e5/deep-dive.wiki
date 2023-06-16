@@ -10,7 +10,8 @@ E) Porites evermanni
 F) Pocillopora meandrina
 
 
-# _Pocillopora verrocosa_ ????
+# _Pocillopora verrocosa_ 
+????
 sub-effort A
 
 
@@ -25,6 +26,9 @@ sub-effort A
 
 
 ---
+
+
+
 
 # _Acropora pulcra_
 
@@ -43,7 +47,16 @@ Abundance: Usually uncommon but may be a dominant species.
 sea also 
 <https://github.com/urol-e5/deep-dive/issues/20>
 
-- <https://www.ncbi.nlm.nih.gov/bioproject/633778> (millipora)
+<https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_013753865.1/>
+
+GCF_013753865.1_Amil_v2.1_genomic.fna 2023-03-02 15:24	459M	 
+GCF_013753865.1_Amil..>	2023-03-02 19:20	7.5G	 
+cds_from_genomic.fna	2023-03-02 15:24	80M	 
+genomic.gff	2023-03-02 15:24	243M	 
+[genomic.gtf](https://gannet.fish.washington.edu/seashell/bu-github/deep-dive/D-Apul/data/Amil/ncbi_dataset/data/GCF_013753865.1/genomic.gtf)	2023-03-03 09:31	328M	 
+protein.faa	2023-03-02 15:24	25M	 
+rna.fna	2023-03-02 15:24	114M	 
+sequence_report.jsonl	2023-03-02 15:24	208K	 
 
 ^^^ Need to make accessible ^^^
 

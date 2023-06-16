@@ -1,7 +1,8 @@
-## _A.pulchra_
+## _A. pulchra_
+sub-effort D
 
 RNA-seq (trimmed):
-
+ 
 - [https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/A_pulchra/trimmed/](https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/A_pulchra/trimmed/)
 
     - [Trimming details](https://robertslab.github.io/sams-notebook/2023/05/19/FastQ-QC-and-Trimming-E5-Coral-RNA-seq-Data-for-A.pulchra-P.evermanni-and-P.meandrina-Using-FastQC-fastp-and-MultiQC-on-Mox.html)
@@ -12,7 +13,8 @@ RNA-seq (raw):
 
 ---
 
-## _P.evermanni_
+## _P. evermanni_
+sub-effort E
 
 RNA-seq (trimmed):
 
@@ -26,7 +28,8 @@ RNA-seq (raw):
 
 ---
 
-## _P.meandrina_
+## _P. meandrina_
+sub-effort F
 
 RNA-seq (trimmed):
 
@@ -40,7 +43,7 @@ RNA-seq (raw):
 
 ---
 
-## _P.verrucosa_
+## _P. verrucosa_
 
 RNA-seq (trimmed):
 

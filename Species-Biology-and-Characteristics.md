@@ -5,7 +5,7 @@ D) Acropora pulcra
 
 E) Porites evermanni
 
-F) Porites meandrina
+F) Pocillopora meandrina
 
 
 ---
@@ -51,7 +51,7 @@ sea also
 
 
 
-# Porites meandrina
+# Pocillopora meandrina
 
 <img src="https://www.fisheries.noaa.gov/s3/styles/original/s3/dam-migration/640x427-coral_cauliflower_150_rrr.jpg" width="260">
 
@@ -70,3 +70,10 @@ Abundance: Common on exposed reef fronts, uncommon elsewhere.
 - <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
 ^^^ Need to make accessible ^^^
+
+**Transposable Elements** via Repeat Masker
+(_https://github.com/urol-e5/deep-dive/issues/4)
+
+- https://gannet.fish.washington.edu/Atumefaciens/20230526-pmea-repeatmasker-Pocillopora_meandrina_HIv1.assembly/Pocillopora_meandrina_HIv1.assembly.fasta.out.gff
+
+

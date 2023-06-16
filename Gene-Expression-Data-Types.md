@@ -44,6 +44,7 @@ RNA-seq (raw):
 ---
 
 ## _P. verrucosa_
+sub-effort A
 
 RNA-seq (trimmed):
 

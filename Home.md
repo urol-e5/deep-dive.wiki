@@ -5,7 +5,6 @@ Links to all data types can be found in the side menu over there --->
 sub-efforts
 
 A) https://github.com/hputnam/Becker_E5 (Pocillopora verrucosa genome)
-
 https://gannet.fish.washington.edu/Atumefaciens/hputnam-Becker_E5/
 OSF
 Nutrient exposure

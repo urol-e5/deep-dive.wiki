@@ -49,14 +49,20 @@ sea also
 
 <https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_013753865.1/>
 
-GCF_013753865.1_Amil_v2.1_genomic.fna 2023-03-02 15:24	459M	 
-GCF_013753865.1_Amil..>	2023-03-02 19:20	7.5G	 
-cds_from_genomic.fna	2023-03-02 15:24	80M	 
-genomic.gff	2023-03-02 15:24	243M	 
-[genomic.gtf](https://gannet.fish.washington.edu/seashell/bu-github/deep-dive/D-Apul/data/Amil/ncbi_dataset/data/GCF_013753865.1/genomic.gtf)	2023-03-03 09:31	328M	 
-protein.faa	2023-03-02 15:24	25M	 
-rna.fna	2023-03-02 15:24	114M	 
-sequence_report.jsonl	2023-03-02 15:24	208K	 
+<https://www.ncbi.nlm.nih.gov/genome/annotation_euk/Acropora_millepora/101/>
+
+### Genome
+
+GCF_013753865.1_Amil_v2.1_genomic.fna - http://gannet.fish.washington.edu/seashell/snaps/GCF_013753865.1_Amil_v2.1_genomic.fna
+
+md5 
+GCF_013753865.1_Amil_v2.1_genomic.fna = e4491d2710f86311e53680c5ca23c232
+
+
+GCF_013753865.1_Amil_v2.1_genomic.gff - 
+
+md5
+GCF_013753865.1_Amil_v2.1_genomic.gff = eca0bae84f91c3264287f76afbe86189
 
 ^^^ Need to make accessible ^^^
 

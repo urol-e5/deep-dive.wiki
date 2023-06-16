@@ -10,6 +10,26 @@ E) Porites evermanni
 F) Pocillopora meandrina
 
 
+
+Sample Name*	Species/Strain*
+POR-71-S1-TP2	Porites evermanni
+POR-73-S1-TP2	Porites evermanni
+POR-76-S1-TP2	Porites evermanni
+POR-79-S1-TP2	Porites evermanni
+POR-82-S1-TP2	Porites evermanni
+POC-47-S1-TP2	Pocillopora meandrina
+POC-48-S1-TP2	Pocillopora meandrina
+POC-50-S1-TP2	Pocillopora meandrina
+POC-53-S1-TP2	Pocillopora meandrina
+POC-57-S1-TP2	Pocillopora meandrina
+ACR-140-S1-TP2	Acropora pulchra
+ACR-145-S1-TP2	Acropora pulchra
+ACR-150-S1-TP2	Acropora pulchra
+ACR-173-S1-TP2	Acropora pulchra
+ACR-178-S1-TP2	Acropora pulchra
+
+
+
 # _Pocillopora verrocosa_ 
 ????
 sub-effort A

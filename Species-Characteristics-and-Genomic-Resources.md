@@ -53,7 +53,7 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
 ## Genomic Resources 
 
-sea also:
+see also:
 
 <https://github.com/urol-e5/deep-dive/issues/20>
 
@@ -93,18 +93,8 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
 ## Genomic Resources
 
-<<<<<<< HEAD
-`Porites_evermanni_v1.fa`:
+see also:
 
-- [https://www.genoscope.cns.fr/corals/data/Porites_evermanni_v1.fa](https://www.genoscope.cns.fr/corals/data/Porites_evermanni_v1.fa)
-
-- md5: `8e58bf0417bab85a2882f95fb2e8bb56`
-
-sea also:
-
-=======
-sea also 
->>>>>>> parent of 2dfc0c7 (add link to Pevermanni genome FastA)
 <https://github.com/urol-e5/deep-dive/issues/21>
 
 

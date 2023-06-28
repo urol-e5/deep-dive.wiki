@@ -93,6 +93,7 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
 ## Genomic Resources
 
+<<<<<<< HEAD
 `Porites_evermanni_v1.fa`:
 
 - [https://www.genoscope.cns.fr/corals/data/Porites_evermanni_v1.fa](https://www.genoscope.cns.fr/corals/data/Porites_evermanni_v1.fa)
@@ -101,6 +102,9 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
 sea also:
 
+=======
+sea also 
+>>>>>>> parent of 2dfc0c7 (add link to Pevermanni genome FastA)
 <https://github.com/urol-e5/deep-dive/issues/21>
 
 
@@ -127,7 +131,7 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
 
 - [https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta)
-    - Downloaded 20230519 from <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
+    - Downloaded from <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
 **Transposable Elements** via Repeat Masker
 (https://github.com/urol-e5/deep-dive/issues/4)

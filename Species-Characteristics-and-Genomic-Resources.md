@@ -3,7 +3,7 @@ Here we will try to list out key species (corresponding to sub-efforts), describ
 
 A) Pocillopora verrocosa / meadrina?
 
-D) Acropora pulcra
+D) Acropora pulchra
 
 E) Porites evermanni
 
@@ -30,7 +30,7 @@ sub-effort A
 
 
 
-# _Acropora pulcra_
+# _Acropora pulchra_
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Acropora_pulchra.jpg/1024px-Acropora_pulchra.jpg" width="260">
 

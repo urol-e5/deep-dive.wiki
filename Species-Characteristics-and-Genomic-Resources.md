@@ -93,7 +93,11 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
 ## Genomic Resources
 
+`Porites_evermanni_v1.fa`:
+
 - [https://www.genoscope.cns.fr/corals/data/Porites_evermanni_v1.fa](https://www.genoscope.cns.fr/corals/data/Porites_evermanni_v1.fa)
+
+- md5: `8e58bf0417bab85a2882f95fb2e8bb56`
 
 sea also:
 

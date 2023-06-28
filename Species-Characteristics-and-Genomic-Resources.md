@@ -93,7 +93,10 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
 ## Genomic Resources
 
-sea also 
+- [https://www.genoscope.cns.fr/corals/data/Porites_evermanni_v1.fa](https://www.genoscope.cns.fr/corals/data/Porites_evermanni_v1.fa)
+
+sea also:
+
 <https://github.com/urol-e5/deep-dive/issues/21>
 
 
@@ -120,7 +123,7 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
 
 - [https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta)
-    - Downloaded from <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
+    - Downloaded 20230519 from <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
 **Transposable Elements** via Repeat Masker
 (https://github.com/urol-e5/deep-dive/issues/4)

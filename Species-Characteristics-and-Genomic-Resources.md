@@ -119,13 +119,24 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
 ## Genomic Resources
 
-
+**Genome**
 - [https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta)
-    - Downloaded from <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
+    - Downloaded 20230519: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
-**Transposable Elements** via Repeat Masker
+**GFFs**
+- Genes
+
+    - [Pocillopora_meandrina_HIv1.genes.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.genes.gff3) (55MB)
+
+        - MD5 checksum: `ace5c9a588321fada8e6771a1c758861`
+
+        - Downloaded 20230519: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
+
+        - NOTE: This is labelled as a GFF3, but in reality is a GTF file; as it only contains transcript/exon/CDS features. There are no gene features (e.g. 5'/3'UTR, mRNA, etc)
+
+- Transposable Elements via Repeat Masker
 (https://github.com/urol-e5/deep-dive/issues/4)
 
-- https://gannet.fish.washington.edu/Atumefaciens/20230526-pmea-repeatmasker-Pocillopora_meandrina_HIv1.assembly/Pocillopora_meandrina_HIv1.assembly.fasta.out.gff
+  - https://gannet.fish.washington.edu/Atumefaciens/20230526-pmea-repeatmasker-Pocillopora_meandrina_HIv1.assembly/Pocillopora_meandrina_HIv1.assembly.fasta.out.gff
 
 

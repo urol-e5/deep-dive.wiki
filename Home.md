@@ -2,20 +2,23 @@ Welcome to the deep-dive wiki!
 
 Links to all data types can be found in the side menu over there --->
 
-sub-efforts
+Sub-efforts:
 
-A) https://github.com/hputnam/Becker_E5 (Pocillopora verrucosa genome)
-https://gannet.fish.washington.edu/Atumefaciens/hputnam-Becker_E5/
-OSF
-Nutrient exposure
+A) _Pocillopora verrucosa_
+- Genome: https://github.com/hputnam/Becker_E5
+- OSF Nutrient Exposure: https://gannet.fish.washington.edu/Atumefaciens/hputnam-Becker_E5/
 
-B) https://github.com/hputnam/HI_Bleaching_Timeseries/tree/main/Dec-July-2019-analysis (Montipora capitata genome)
 
-C) https://github.com/emmastrand/Acclim_Dynamics_molecular (Pocillopora acuta genome)
-This effort is somewhat comprimised as ploidy (unintended), overwhelm signals
+B) _Montipora capitata_
+- Genome: https://github.com/hputnam/HI_Bleaching_Timeseries/tree/main/Dec-July-2019-analysis 
 
-D) Acropora pulcra 
+C) _Pocillopora acuta_
 
-E) Porites evermanni
+- Genome: https://github.com/emmastrand/Acclim_Dynamics_molecular
+    - This effort is somewhat compromised, as ploidy (unintended), overwhelm signals
 
-F) Pocillopora meandrina
+D) _Acropora pulchra_ 
+
+E) _Porites evermanni_
+
+F) _Pocillopora meandrina_

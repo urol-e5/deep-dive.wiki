@@ -11,6 +11,18 @@ RNA-seq (raw):
 
 - [https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/](https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/)
 
+sRNA-seq (trimmed):
+
+- [20230620-E5_coral-fastqc-flexbar-multiqc-sRNAseq/A_pulchra/trimmed/](https://gannet.fish.washington.edu/Atumefaciens/20230620-E5_coral-fastqc-flexbar-multiqc-sRNAseq/A_pulchra/trimmed/)
+
+    - [Trimming details](https://robertslab.github.io/sams-notebook/2023/06/20/Trimming-and-QC-E5-Coral-sRNA-seq-Data-fro-A.pulchra-P.evermanni-and-P.meandrina-Using-FastQC-flexbar-and-MultiQC-on-Mox.html)
+
+sRNA-seq (raw)
+
+  - [https://owl.fish.washington.edu/nightingales/A_pulchra/30-852430235/](https://owl.fish.washington.edu/nightingales/A_pulchra/30-852430235/)
+
+  - FastQ prefix: `sRNA-`
+
 ---
 
 ## _P. evermanni_
@@ -26,6 +38,19 @@ RNA-seq (raw):
 
 - [https://owl.fish.washington.edu/nightingales/P_evermanni/30-789513166/](https://owl.fish.washington.edu/nightingales/P_evermanni/30-789513166/)
 
+
+sRNA-seq (trimmed):
+
+- [https://gannet.fish.washington.edu/Atumefaciens/20230620-E5_coral-fastqc-flexbar-multiqc-sRNAseq/P_evermanni/trimmed/](https://gannet.fish.washington.edu/Atumefaciens/20230620-E5_coral-fastqc-flexbar-multiqc-sRNAseq/P_evermanni/trimmed/)
+
+    - [Trimming details](https://robertslab.github.io/sams-notebook/2023/06/20/Trimming-and-QC-E5-Coral-sRNA-seq-Data-fro-A.pulchra-P.evermanni-and-P.meandrina-Using-FastQC-flexbar-and-MultiQC-on-Mox.html)
+
+sRNA-seq (raw)
+
+  - [https://owl.fish.washington.edu/nightingales/P_evermanni/30-852430235/](https://owl.fish.washington.edu/nightingales/P_evermanni/30-852430235/)
+
+    - FastQ prefix: `sRNA-`
+
 ---
 
 ## _P. meandrina_
@@ -40,6 +65,18 @@ RNA-seq (trimmed):
 RNA-seq (raw):
 
 - [https://owl.fish.washington.edu/nightingales/P_meandrina/30-789513166/](https://owl.fish.washington.edu/nightingales/P_meandrina/30-789513166/)
+
+sRNA-seq (trimmed):
+
+- [https://gannet.fish.washington.edu/Atumefaciens/20230620-E5_coral-fastqc-flexbar-multiqc-sRNAseq/P_meandrina/trimmed/](https://gannet.fish.washington.edu/Atumefaciens/20230620-E5_coral-fastqc-flexbar-multiqc-sRNAseq/P_meandrina/trimmed/)
+
+    - [Trimming details](https://robertslab.github.io/sams-notebook/2023/06/20/Trimming-and-QC-E5-Coral-sRNA-seq-Data-fro-A.pulchra-P.evermanni-and-P.meandrina-Using-FastQC-flexbar-and-MultiQC-on-Mox.html)
+
+sRNA-seq (raw)
+
+  - [https://owl.fish.washington.edu/nightingales/P_meandrina/30-852430235/](https://owl.fish.washington.edu/nightingales/P_meandrina/30-852430235/)
+
+    - FastQ prefix: `sRNA-`
 
 ---
 

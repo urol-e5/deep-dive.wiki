@@ -12,7 +12,7 @@ F) Pocillopora meandrina
 ---
 
 
-
+Table denoted samples for D, E, and F
 
 | Sample Name*      | Species/Strain*      |
 |-------------------|----------------------|

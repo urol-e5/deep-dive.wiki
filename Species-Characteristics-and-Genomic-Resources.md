@@ -122,6 +122,13 @@ see also:
 <https://github.com/urol-e5/deep-dive/issues/21>
 
 
+Genome:
+
+- https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.fa : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
+
+- md5: `8e58bf0417bab85a2882f95fb2e8bb56`
+
+
 ---
 
 # Pocillopora meandrina

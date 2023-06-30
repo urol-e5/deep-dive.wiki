@@ -97,6 +97,13 @@ GCF_013753865.1_Amil_v2.1_genomic.gff - http://gannet.fish.washington.edu/seashe
   - md5: `eca0bae84f91c3264287f76afbe86189`
 
 
+
+Protein
+
+- GCF_013753865.1_Amil_v2.1.protein.faa - http://gannet.fish.washington.edu/seashell/snaps/GCF_013753865.1_Amil_v2.1.protein.faa
+
+- md5: `8125fbba63f60d12e2381c9d89caec94`
+
 ---
 
 # Porites evermanni

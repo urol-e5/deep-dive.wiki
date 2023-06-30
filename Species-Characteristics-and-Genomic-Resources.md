@@ -133,8 +133,14 @@ GFF:
 
 - Porites_evermanni_v1.annot.gff: https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.annot.gff : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
 
-- md5: 9ef993fdb4ae01ea1a6c64c855dd8472
+- md5: `9ef993fdb4ae01ea1a6c64c855dd8472`
 
+
+Proteins
+
+- Porites_evermanni_v1.annot.pep.fa: https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.annot.pep.fa : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
+
+- md5: `3fce204309b6bd6fc03370512f1d81a9`
 ---
 
 # Pocillopora meandrina

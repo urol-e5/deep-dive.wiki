@@ -1,6 +1,11 @@
+On this page we will provide 
+
+
+
 ## _A. pulchra_
 sub-effort D
 
+### Raw
 RNA-seq (trimmed):
  
 - [https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/A_pulchra/trimmed/](https://gannet.fish.washington.edu/Atumefaciens/20230519-E5_coral-fastqc-fastp-multiqc-RNAseq/A_pulchra/trimmed/)
@@ -23,6 +28,13 @@ sRNA-seq (raw)
 
   - FastQ prefix: `sRNA-`
 
+
+### Feature Lists and Fastas
+
+
+
+
+### Count Matrices
 ---
 
 ## _P. evermanni_
@@ -51,6 +63,14 @@ sRNA-seq (raw)
 
     - FastQ prefix: `sRNA-`
 
+
+### Feature Lists and Fastas
+
+
+
+
+### Count Matrices
+
 ---
 
 ## _P. meandrina_
@@ -77,6 +97,13 @@ sRNA-seq (raw)
   - [https://owl.fish.washington.edu/nightingales/P_meandrina/30-852430235/](https://owl.fish.washington.edu/nightingales/P_meandrina/30-852430235/)
 
     - FastQ prefix: `sRNA-`
+
+### Feature Lists and Fastas
+
+
+
+
+### Count Matrices
 
 ---
 

@@ -189,4 +189,11 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 
   - https://gannet.fish.washington.edu/Atumefaciens/20230526-pmea-repeatmasker-Pocillopora_meandrina_HIv1.assembly/Pocillopora_meandrina_HIv1.assembly.fasta.out.gff
 
+**Protein**
+
+- Pocillopora_meandrina_HIv1.genes.pep.faa - https://gannet.fish.washington.edu/seashell/snaps/Pocillopora_meandrina_HIv1.genes.pep.faa
+Downloaded 20230623: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
+
+- md5 `85109775369ecd9699bd2251e86ca630`
+
 

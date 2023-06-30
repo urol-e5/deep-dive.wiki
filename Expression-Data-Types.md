@@ -1,4 +1,4 @@
-On this page we will provide expression data derived from RNA. Specifically **Raw** data (including sequence reads trimmed and untrimmed', **Feature Lists and Fastas* which will include list of discovered products (eg sRNA, lncRNA, and corresponding fastas), and **Count Matrices**.
+On this page we will provide expression data derived from RNA. Specifically **Raw** data (including sequence reads trimmed and untrimmed', **Feature Lists and Fastas** which will include list of discovered products (eg sRNA, lncRNA, and corresponding fastas), and **Count Matrices**.
 
 
 

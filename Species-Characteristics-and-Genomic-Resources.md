@@ -124,10 +124,16 @@ see also:
 
 Genome:
 
-- https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.fa : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
+- Porites_evermanni_v1.fa: https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.fa : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
 
 - md5: `8e58bf0417bab85a2882f95fb2e8bb56`
 
+
+GFF: 
+
+- Porites_evermanni_v1.annot.gff: https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.annot.gff : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
+
+- md5: 9ef993fdb4ae01ea1a6c64c855dd8472
 
 ---
 

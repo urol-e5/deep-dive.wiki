@@ -9,8 +9,8 @@ sub-effort D
 
 RNA-seq:
 - [https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/](https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/)
-sRNA-seq
 
+sRNA-seq:
 - [https://owl.fish.washington.edu/nightingales/A_pulchra/30-852430235/](https://owl.fish.washington.edu/nightingales/A_pulchra/30-852430235/)
 
   - FastQ prefix: `sRNA-`

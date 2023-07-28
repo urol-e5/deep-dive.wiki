@@ -34,7 +34,7 @@ sRNA-seq:
 
 ### Feature Lists and FastAs
 
-lncRNAs: [GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/apul_merged_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/apul_final_lncRNAs.fasta)
+lncRNAs: GTF, FASTA
 
 
 
@@ -114,7 +114,7 @@ sRNA-seq:
 
 ### Feature Lists and FastAs
 
-lncRNAs: [GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_merged_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_final_lncRNAs.fasta)
+lncRNAs: GTF, FASTA
 
 
 

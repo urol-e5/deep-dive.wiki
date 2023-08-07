@@ -104,6 +104,16 @@ Protein
 
 - md5: `8125fbba63f60d12e2381c9d89caec94`
 
+sRNA
+
+- `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/A_pulchra/ShortStack_out/known_miRNAs.gff3
+
+  - md5: `d9c407fde49dad766805eed720ef56b0`
+
+- `known_miRNAs.fasta` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/A_pulchra/ShortStack_out/known_miRNAs.fasta
+
+  - md5: `bffabff46f25a8f6cf9b971f7d633fe5`
+
 ---
 
 # Porites evermanni
@@ -136,11 +146,19 @@ Genome:
 - md5: `8e58bf0417bab85a2882f95fb2e8bb56`
 
 
-GFF: 
-
 - Porites_evermanni_v1.annot.gff: https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.annot.gff : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
 
 - md5: `9ef993fdb4ae01ea1a6c64c855dd8472`
+
+sRNA
+
+- `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230731-peve-E5_coral-ShortStack-sRNAseq/P_evermanni/ShortStack_out/known_miRNAs.gff3
+
+  - md5: `5df2467b645659472bc23d041756e94e`
+
+- `known_miRNAs.fasta` - https://gannet.fish.washington.edu/Atumefaciens/20230731-peve-E5_coral-ShortStack-sRNAseq/P_evermanni/ShortStack_out/known_miRNAs.fasta
+
+  - md5: `442af6be35fa6870a88db7908aaf25c2`
 
 
 Proteins
@@ -173,7 +191,6 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 - [https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta)
     - Downloaded 20230519: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
-**GFFs**
 - Genes
 
     - [Pocillopora_meandrina_HIv1.genes.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.genes.gff3) (55MB)
@@ -188,6 +205,16 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
 (https://github.com/urol-e5/deep-dive/issues/4)
 
   - https://gannet.fish.washington.edu/Atumefaciens/20230526-pmea-repeatmasker-Pocillopora_meandrina_HIv1.assembly/Pocillopora_meandrina_HIv1.assembly.fasta.out.gff
+
+- sRNA
+
+    - `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.gff3
+
+      - md5: `202a1cdd106eaa2a67181259ae4f0012`
+
+    - `known_miRNAs.fasta` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.fasta
+
+      - md5: `c1850de64682fea588fdec9e48715f0d`
 
 **Protein**
 

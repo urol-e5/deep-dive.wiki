@@ -80,6 +80,9 @@ lncRNAs: [GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_dedup
 
 ### Count Matrices
 
+- [Coding](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_coding.isoform.counts.matrix)
+- [lncRNA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_lncRNA.isoform.counts.matrix)
+
 ---
 
 ## _P. meandrina_

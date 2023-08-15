@@ -8,7 +8,7 @@ D) Acropora pulchra
 E) Porites evermanni
 
 F) Pocillopora meandrina
-
+sRNA-ACR-140-S1-TP2_R1_001.fastq.gz
 ---
 
 
@@ -33,6 +33,23 @@ Table denoted samples for D, E, and F
 | ACR-178-S1-TP2    | Acropora pulchra     |
 
 
+| sRNA-seq Sample Name | Species/Strain        |
+|----------------------|-----------------------|
+| ACR-140-S1-TP2       | Acropora pulchra      |
+| ACR-145-S1-TP2       | Acropora pulchra      |
+| ACR-150-S1-TP2       | Acropora pulchra      |
+| ACR-173-S1-TP2       | Acropora pulchra      |
+| ACR-178-S1-TP2       | Acropora pulchra      |
+| POC-47-S1-TP2        | Pocillopora meandrina |
+| POC-48-S1-TP2        | Pocillopora meandrina |
+| POC-50-S1-TP2        | Pocillopora meandrina |
+| POC-53-S1-TP2        | Pocillopora meandrina |
+| POC-57-S1-TP2        | Pocillopora meandrina |
+| POR-73-S1-TP2        | Porites evermanni     |
+| POR-79-S1-TP2        | Porites evermanni     |
+| POR-82-S1-TP2        | Porites evermanni     |
+
+- Some samples failed QC and did not get sequenced for sRNA-seq.
 
 
 # _Pocillopora verrocosa_ 

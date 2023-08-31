@@ -8,8 +8,6 @@ D) Acropora pulchra
 E) Porites evermanni
 
 F) Pocillopora meandrina
-sRNA-ACR-140-S1-TP2_R1_001.fastq.gz
----
 
 
 Table denoted samples for D, E, and F

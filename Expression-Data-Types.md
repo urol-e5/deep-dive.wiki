@@ -35,11 +35,6 @@ sRNA-seq:
 
 
 
-### Feature Lists and FastAs
-
-lncRNAs: [GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/apul_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/apul_bedtools_lncRNAs.fasta)
-
-
 
 ### Count Matrices
 ---
@@ -74,10 +69,6 @@ sRNA-seq:
 
   - FastQ prefix: `sRNA-`
 
-
-### Feature Lists and FastAs
-
-lncRNAs: [GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_bedtools_lncRNAs.fasta)
 
 
 
@@ -117,10 +108,6 @@ sRNA-seq:
 - [https://owl.fish.washington.edu/nightingales/P_meandrina/30-852430235/](https://owl.fish.washington.edu/nightingales/P_meandrina/30-852430235/)
 
   - FastQ prefix: `sRNA-`
-
-### Feature Lists and FastAs
-
-lncRNAs: [GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_bedtools_lncRNAs.fasta)
 
 
 

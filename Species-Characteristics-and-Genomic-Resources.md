@@ -247,10 +247,6 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
       - md5: `c1850de64682fea588fdec9e48715f0d`
 
 
-lncRNA
-
-[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_bedtools_lncRNAs.fasta)
-
 
 **Protein**
 
@@ -258,5 +254,9 @@ lncRNA
 Downloaded 20230623: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
 - md5 `85109775369ecd9699bd2251e86ca630`
+
+lncRNA
+
+[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_bedtools_lncRNAs.fasta)
 
 

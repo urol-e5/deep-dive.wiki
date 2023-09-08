@@ -1,6 +1,8 @@
 
 Here we will try to list out key species (corresponding to sub-efforts), describe the briefly and provide links to cononical genomic resources to use for analysis.
 
+**TLDR: This is where we hope to have sequence files and genome feature files. **
+
 A) Pocillopora verrocosa / meadrina?
 
 D) Acropora pulchra

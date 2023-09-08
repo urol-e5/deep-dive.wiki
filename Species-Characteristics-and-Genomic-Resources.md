@@ -131,6 +131,11 @@ sRNA
 
   - md5: `bffabff46f25a8f6cf9b971f7d633fe5`
 
+
+lncRNA 
+
+[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/apul_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/apul_bedtools_lncRNAs.fasta)
+
 ---
 
 # Porites evermanni
@@ -183,6 +188,14 @@ Proteins
 - Porites_evermanni_v1.annot.pep.fa: https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.annot.pep.fa : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
 
 - md5: `3fce204309b6bd6fc03370512f1d81a9`
+
+
+lncRNA
+
+[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_bedtools_lncRNAs.fasta)
+
+
+
 ---
 
 # Pocillopora meandrina
@@ -232,6 +245,12 @@ _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/s
     - `known_miRNAs.fasta` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.fasta
 
       - md5: `c1850de64682fea588fdec9e48715f0d`
+
+
+lncRNA
+
+[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_bedtools_lncRNAs.fasta)
+
 
 **Protein**
 

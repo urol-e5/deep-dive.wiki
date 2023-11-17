@@ -3,8 +3,6 @@ Here we will try to list out key species (corresponding to sub-efforts), describ
 
 **TLDR: This is where we hope to have sequence files and genome feature files.**
 
-A) Pocillopora verrocosa / meadrina?
-
 D) Acropora pulchra
 
 E) Porites evermanni
@@ -50,24 +48,6 @@ Table denoted samples for D, E, and F
 | POR-82-S1-TP2        | Porites evermanni     |
 
 - Some samples failed QC and did not get sequenced for sRNA-seq.
-
-
-# _Pocillopora verrocosa_ 
-????
-sub-effort A
-
-
-
-## Genomic Resources 
-
-lncRNA gtf:
-  - <https://raw.githubusercontent.com/course-fish546-2023/zach-lncRNA/main/output/merged_final_lncRNAs.gtf>
-
-lncRNA fasta:
-
-  - TBD
-
-
 
 
 ---

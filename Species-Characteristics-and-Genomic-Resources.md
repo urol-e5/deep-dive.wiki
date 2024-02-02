@@ -1,5 +1,5 @@
 
-Here we will try to list out key species (corresponding to sub-efforts), describe the briefly and provide links to cononical genomic resources to use for analysis.
+Here we will list out key species (corresponding to sub-efforts), describing them briefly and provide links to canonical genomic resources to use for analysis.
 
 **TLDR: This is where we hope to have sequence files and genome feature files.**
 

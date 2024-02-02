@@ -1,0 +1,1 @@
+Below are links to detailed bioinformatic workflows that guide the processing of raw sequencing data, leading to the generation of count matrices. The workflows incorporate diverse modules, software, and scripts, offering specific details on each processing step, including tasks such as trimming and mapping.

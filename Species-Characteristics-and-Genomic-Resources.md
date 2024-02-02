@@ -57,10 +57,7 @@ Table denoted samples for D, E, and F
 
 # _Acropora pulchra_
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Acropora_pulchra.jpg/1024px-Acropora_pulchra.jpg" width="260">
-
-
-_[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/acropora-pulchra/)_
+<img width="260" alt="Screen Shot 2024-02-01 at 8 04 12 PM" src="https://github.com/urol-e5/deep-dive/assets/40968353/fbb36260-ddff-4b86-a1b7-d9ed4a754556">
 
 >Characters: Colonies are arborescent with cylindrical branches but may be corymbose, with horizontally fused basal branches which have upturned ends. They may form stands more than 5 metres across. Branches are smaller than those of the large staghorn Acropora species. Radial corallites are of mixed sizes, with projecting lower lips.
 >

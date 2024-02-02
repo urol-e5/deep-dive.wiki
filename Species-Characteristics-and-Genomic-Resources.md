@@ -7,7 +7,7 @@ D) Acropora pulchra
 
 E) Porites evermanni
 
-F) Pocillopora meandrina
+F) Pocillopora tuahiniensis
 
 
 Table denoted samples for D, E, and F

@@ -19,11 +19,11 @@ Table denoted samples for D, E, and F
 | POR-76-S1-TP2     | Porites evermanni    |
 | POR-79-S1-TP2     | Porites evermanni    |
 | POR-82-S1-TP2     | Porites evermanni    |
-| POC-47-S1-TP2     | Pocillopora meandrina|
-| POC-48-S1-TP2     | Pocillopora meandrina|
-| POC-50-S1-TP2     | Pocillopora meandrina|
-| POC-53-S1-TP2     | Pocillopora meandrina|
-| POC-57-S1-TP2     | Pocillopora meandrina|
+| POC-47-S1-TP2     | Pocillopora tuahiniensis|
+| POC-48-S1-TP2     | Pocillopora tuahiniensis|
+| POC-50-S1-TP2     | Pocillopora tuahiniensis|
+| POC-53-S1-TP2     | Pocillopora tuahiniensis|
+| POC-57-S1-TP2     | Pocillopora tuahiniensis|
 | ACR-140-S1-TP2    | Acropora pulchra     |
 | ACR-145-S1-TP2    | Acropora pulchra     |
 | ACR-150-S1-TP2    | Acropora pulchra     |
@@ -38,11 +38,11 @@ Table denoted samples for D, E, and F
 | ACR-150-S1-TP2       | Acropora pulchra      |
 | ACR-173-S1-TP2       | Acropora pulchra      |
 | ACR-178-S1-TP2       | Acropora pulchra      |
-| POC-47-S1-TP2        | Pocillopora meandrina |
-| POC-48-S1-TP2        | Pocillopora meandrina |
-| POC-50-S1-TP2        | Pocillopora meandrina |
-| POC-53-S1-TP2        | Pocillopora meandrina |
-| POC-57-S1-TP2        | Pocillopora meandrina |
+| POC-47-S1-TP2        | Pocillopora tuahiniensis |
+| POC-48-S1-TP2        | Pocillopora tuahiniensis |
+| POC-50-S1-TP2        | Pocillopora tuahiniensis |
+| POC-53-S1-TP2        | Pocillopora tuahiniensis |
+| POC-57-S1-TP2        | Pocillopora tuahiniensis |
 | POR-73-S1-TP2        | Porites evermanni     |
 | POR-79-S1-TP2        | Porites evermanni     |
 | POR-82-S1-TP2        | Porites evermanni     |
@@ -176,25 +176,25 @@ lncRNA
 
 ---
 
-# Pocillopora meandrina
+# Pocillopora tuahiniensis
 
 ![download](https://github.com/urol-e5/deep-dive/assets/40968353/1eb435b6-dea5-4358-87e0-aacbcaed377e)
 
 
-_[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/pocillopora-meandrina/)_
+_[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369.1.5)_
 
->Characters: Colonies are small upright bushes. Branches radiate from the initial point of growth. They are flattened, those in shallow water being curved when viewed from above. Verrucae are neat and uniform.
+>Characters: The corallum is hemispherical and the branches are fairly evenly spaced, separated by ap- proximately 1–2 cm. Branches are straight and robust, and most branches ramify. Verrucae are evenly distributed and are equal in size and shape, approximately 1 mm. Verrucae are not verrucose at their tips, but rather are jagged and crown shaped.
 >
->Colour: Usually cream, green or pink.
+>Colour: Colonies may be brown, pink, or pale yellow, and like many Pocil- lopora species, have pigment concentrated in the oral opening of the polyps, forming a dark ring. .
 >
->Similar Species: _Pocillopora kelleheri_. See also _P. verrucosa_, which has relatively prominent verrucae.
+>Sister Species: _Pocillopora verrucosa_, which has relatively prominent verrucae.
 >
->Habitat: Shallow reef environments.
+>Habitat: Shallow reef environments to deep forereef.
 >
->Abundance: Common on exposed reef fronts, uncommon elsewhere.
+>Abundance: Common on lagoon and forereef.
 
 
-## Genomic Resources
+## Genomic Resources from other Pocillopora species
 
 **Genome**
 - [https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta)

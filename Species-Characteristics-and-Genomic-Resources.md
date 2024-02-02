@@ -117,6 +117,7 @@ lncRNA
 
 # Porites evermanni
 
+![porites-evermanni](https://github.com/urol-e5/deep-dive/assets/40968353/36e1eefd-0244-456b-8536-9a1d743b3034)
 
 _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/porites-evermanni/)_
 
@@ -177,7 +178,8 @@ lncRNA
 
 # Pocillopora meandrina
 
-<img src="https://www.fisheries.noaa.gov/s3/styles/original/s3/dam-migration/640x427-coral_cauliflower_150_rrr.jpg" width="260">
+![download](https://github.com/urol-e5/deep-dive/assets/40968353/1eb435b6-dea5-4358-87e0-aacbcaed377e)
+
 
 _[from CORALS of the World](http://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/pocillopora-meandrina/)_
 

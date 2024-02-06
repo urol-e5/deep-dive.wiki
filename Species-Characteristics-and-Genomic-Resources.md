@@ -177,9 +177,7 @@ lncRNA
 ---
 
 # Pocillopora tuahiniensis
-
-![download](https://github.com/urol-e5/deep-dive/assets/40968353/1eb435b6-dea5-4358-87e0-aacbcaed377e)
-
+![Screen Shot 2024-02-06 at 10 46 45 AM](https://github.com/urol-e5/deep-dive/assets/5198996/34a11ec3-51e1-4861-a461-57bfa50149b5)
 
 _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369.1.5)_
 

@@ -111,7 +111,9 @@ sRNA
 
 lncRNA 
 
-[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/apul_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/apul_bedtools_lncRNAs.fasta)
+- `Apul_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/D-Apul/output/05.33-lncRNA-discovery/Apul_lncRNA.fasta
+
+[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/apul_deduplicated_final_lncRNAs.gtf)
 
 ---
 
@@ -170,7 +172,9 @@ Proteins
 
 lncRNA
 
-[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_bedtools_lncRNAs.fasta)
+- `Peve_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/E-Peve/output/Peve_lncRNA.fasta
+
+[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/peve_deduplicated_final_lncRNAs.gtf)
 
 
 
@@ -234,6 +238,8 @@ Downloaded 20230623: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
 lncRNA
 
-[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_deduplicated_final_lncRNAs.gtf), [FASTA](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_bedtools_lncRNAs.fasta)
+- `Pmea_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.fasta
+
+[GTF](https://github.com/zbengt/coral-lncRNA/blob/main/ouput/pmea_deduplicated_final_lncRNAs.gtf)
 
 

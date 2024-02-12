@@ -108,11 +108,11 @@ sRNA
 
   - md5: `bffabff46f25a8f6cf9b971f7d633fe5`
 
-- lncRNA 
+lncRNA 
 
-    - `Apul_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/D-Apul/output/05.33-lncRNA-discovery/Apul_lncRNA.fasta
+- `Apul_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/D-Apul/output/05.33-lncRNA-discovery/Apul_lncRNA.fasta
 
-    - `Apul_lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/D-Apul/output/05.33-lncRNA-discovery/Apul_lncRNA.bed
+- `Apul_lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/D-Apul/output/05.33-lncRNA-discovery/Apul_lncRNA.bed
 ---
 
 # Porites evermanni
@@ -160,11 +160,11 @@ sRNA
 
   - md5: `442af6be35fa6870a88db7908aaf25c2`
 
-- lncRNA
+lncRNA
 
-    - `Peve_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/E-Peve/output/Peve_lncRNA.fasta
+- `Peve_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/E-Peve/output/Peve_lncRNA.fasta
 
-    - `Peve_lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/E-Peve/output/Peve_lncRNA.bed
+- `Peve_lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/E-Peve/output/Peve_lncRNA.bed
 
 
 Proteins

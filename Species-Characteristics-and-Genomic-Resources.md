@@ -90,7 +90,11 @@ GCF_013753865.1_Amil_v2.1_genomic.gff - http://gannet.fish.washington.edu/seashe
 
   - md5: `eca0bae84f91c3264287f76afbe86189`
 
+Transcripts
 
+https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_013753865.1/
+
+- `Apul_GCF_013753865.1_rna.fna` - https://gannet.fish.washington.edu/acropora/E5-deep-dive/Transcripts/Apul_GCF_013753865.1_rna.fna
 
 Protein
 
@@ -211,6 +215,10 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 (https://github.com/urol-e5/deep-dive/issues/4)
 
   - https://gannet.fish.washington.edu/Atumefaciens/20230526-pmea-repeatmasker-Pocillopora_meandrina_HIv1.assembly/Pocillopora_meandrina_HIv1.assembly.fasta.out.gff
+
+- Transcripts (http://cyanophora.rutgers.edu/Pocillopora_meandrina/)
+
+    - `Pocillopora_meandrina_HIv1.genes.cds.fna` - https://gannet.fish.washington.edu/acropora/E5-deep-dive/Transcripts/Pocillopora_meandrina_HIv1.genes.cds.fna
 
 - sRNA
 

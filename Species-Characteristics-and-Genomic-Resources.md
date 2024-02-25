@@ -203,7 +203,7 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ### Genes
 
-    - [Pocillopora_meandrina_HIv1.genes.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.genes.gff3) (55MB)
+   - [Pocillopora_meandrina_HIv1.genes.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.genes.gff3) (55MB)
 
         - MD5 checksum: `ace5c9a588321fada8e6771a1c758861`
 
@@ -216,25 +216,25 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
   - https://gannet.fish.washington.edu/Atumefaciens/20230526-pmea-repeatmasker-Pocillopora_meandrina_HIv1.assembly/Pocillopora_meandrina_HIv1.assembly.fasta.out.gff
 
-### Transcripts (http://cyanophora.rutgers.edu/Pocillopora_meandrina/)
+### Transcripts 
 
-    - `Pocillopora_meandrina_HIv1.genes.cds.fna` - https://gannet.fish.washington.edu/acropora/E5-deep-dive/Transcripts/Pocillopora_meandrina_HIv1.genes.cds.fna
+   - `Pocillopora_meandrina_HIv1.genes.cds.fna` - https://gannet.fish.washington.edu/acropora/E5-deep-dive/Transcripts/Pocillopora_meandrina_HIv1.genes.cds.fna; (http://cyanophora.rutgers.edu/Pocillopora_meandrina/)
 
 ### sRNA
 
-    - `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.gff3
+   - `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.gff3
 
       - md5: `202a1cdd106eaa2a67181259ae4f0012`
 
-    - `known_miRNAs.fasta` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.fasta
+   - `known_miRNAs.fasta` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.fasta
 
       - md5: `c1850de64682fea588fdec9e48715f0d`
 
 ### lncRNA
 
-    - `Pmea_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.fasta
+   - `Pmea_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.fasta
 
-    - `Pmea-lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.bed
+   - `Pmea-lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.bed
 
 
 

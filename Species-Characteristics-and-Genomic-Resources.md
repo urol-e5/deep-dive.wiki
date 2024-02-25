@@ -90,19 +90,19 @@ GCF_013753865.1_Amil_v2.1_genomic.gff - http://gannet.fish.washington.edu/seashe
 
   - md5: `eca0bae84f91c3264287f76afbe86189`
 
-Transcripts
+### Transcripts
 
 https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_013753865.1/
 
 - `Apul_GCF_013753865.1_rna.fna` - https://gannet.fish.washington.edu/acropora/E5-deep-dive/Transcripts/Apul_GCF_013753865.1_rna.fna
 
-Protein
+### Protein
 
 - GCF_013753865.1_Amil_v2.1.protein.faa - http://gannet.fish.washington.edu/seashell/snaps/GCF_013753865.1_Amil_v2.1.protein.faa
 
 - md5: `8125fbba63f60d12e2381c9d89caec94`
 
-sRNA
+### sRNA
 
 - `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/A_pulchra/ShortStack_out/known_miRNAs.gff3
 
@@ -112,7 +112,7 @@ sRNA
 
   - md5: `bffabff46f25a8f6cf9b971f7d633fe5`
 
-lncRNA 
+### lncRNA 
 
 - `Apul_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/D-Apul/output/05.33-lncRNA-discovery/Apul_lncRNA.fasta
 
@@ -143,7 +143,7 @@ see also:
 <https://github.com/urol-e5/deep-dive/issues/21>
 
 
-Genome:
+### Genome:
 
 - Porites_evermanni_v1.fa: https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.fa : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
 
@@ -154,7 +154,7 @@ Genome:
 
 - md5: `9ef993fdb4ae01ea1a6c64c855dd8472`
 
-sRNA
+### sRNA
 
 - `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230731-peve-E5_coral-ShortStack-sRNAseq/P_evermanni/ShortStack_out/known_miRNAs.gff3
 
@@ -164,14 +164,14 @@ sRNA
 
   - md5: `442af6be35fa6870a88db7908aaf25c2`
 
-lncRNA
+### lncRNA
 
 - `Peve_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/E-Peve/output/Peve_lncRNA.fasta
 
 - `Peve_lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/E-Peve/output/Peve_lncRNA.bed
 
 
-Proteins
+### Proteins
 
 - Porites_evermanni_v1.annot.pep.fa: https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.annot.pep.fa : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
 
@@ -197,11 +197,11 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ## Genomic Resources from other Pocillopora species
 
-**Genome**
+### Genome
 - [https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta)
     - Downloaded 20230519: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
-- Genes
+### Genes
 
     - [Pocillopora_meandrina_HIv1.genes.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.genes.gff3) (55MB)
 
@@ -211,16 +211,16 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
         - NOTE: This is labelled as a GFF3, but in reality is a GTF file; as it only contains transcript/exon/CDS features. There are no gene features (e.g. 5'/3'UTR, mRNA, etc)
 
-- Transposable Elements via Repeat Masker
+### Transposable Elements via Repeat Masker
 (https://github.com/urol-e5/deep-dive/issues/4)
 
   - https://gannet.fish.washington.edu/Atumefaciens/20230526-pmea-repeatmasker-Pocillopora_meandrina_HIv1.assembly/Pocillopora_meandrina_HIv1.assembly.fasta.out.gff
 
-- Transcripts (http://cyanophora.rutgers.edu/Pocillopora_meandrina/)
+### Transcripts (http://cyanophora.rutgers.edu/Pocillopora_meandrina/)
 
     - `Pocillopora_meandrina_HIv1.genes.cds.fna` - https://gannet.fish.washington.edu/acropora/E5-deep-dive/Transcripts/Pocillopora_meandrina_HIv1.genes.cds.fna
 
-- sRNA
+### sRNA
 
     - `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.gff3
 
@@ -230,7 +230,7 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
       - md5: `c1850de64682fea588fdec9e48715f0d`
 
-- lncRNA
+### lncRNA
 
     - `Pmea_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.fasta
 
@@ -238,7 +238,7 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 
 
-**Protein**
+### Protein
 
 - Pocillopora_meandrina_HIv1.genes.pep.faa - https://gannet.fish.washington.edu/seashell/snaps/Pocillopora_meandrina_HIv1.genes.pep.faa
 Downloaded 20230623: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>

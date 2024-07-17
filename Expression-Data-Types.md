@@ -13,7 +13,7 @@ sub-effort D
 RNA-seq:
 - [https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/](https://owl.fish.washington.edu/nightingales/A_pulchra/30-789513166/)
 
-  - Sequencing report: [Azenta_30-789513166_Data_Report.html](./Azenta_30-789513166_Data_Report.html)
+  - Sequencing report: [Azenta_30-789513166_Data_Report.html](https://owl.fish.washington.edu/nightingales/P_evermanni/30-789513166/Azenta_30-789513166_Data_Report.html)
 
 sRNA-seq:
 - [https://owl.fish.washington.edu/nightingales/A_pulchra/30-852430235/](https://owl.fish.washington.edu/nightingales/A_pulchra/30-852430235/)

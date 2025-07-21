@@ -114,9 +114,9 @@ https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_013753865.1/
 
 ### lncRNA 
 
-- `Apul_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/D-Apul/output/05.33-lncRNA-discovery/Apul_lncRNA.fasta
+- `Apul_lncRNA.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/refs/heads/main/D-Apul/output/25-lncRNA-clean-up/Apul_lncRNA.fasta
 
-- `Apul_lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/D-Apul/output/05.33-lncRNA-discovery/Apul_lncRNA.bed
+- `Apul_lncRNA.bed` - https://raw.githubusercontent.com/urol-e5/deep-dive/refs/heads/main/D-Apul/output/25-lncRNA-clean-up/Apul_lncRNA.bed
 ---
 
 # Porites evermanni

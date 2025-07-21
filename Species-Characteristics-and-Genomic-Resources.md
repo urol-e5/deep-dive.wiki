@@ -173,9 +173,9 @@ Code for transcripts fasta construction here: https://github.com/urol-e5/deep-di
 
 ### lncRNA
 
-- `Peve_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/E-Peve/output/Peve_lncRNA.fasta
+- `Peve_lncRNA.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/refs/heads/main/E-Peve/output/22-lncRNA-clean-up/Peve_lncRNA.fasta
 
-- `Peve_lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/E-Peve/output/Peve_lncRNA.bed
+- `Peve_lncRNA.bed` - https://raw.githubusercontent.com/urol-e5/deep-dive/refs/heads/main/E-Peve/output/22-lncRNA-clean-up/Peve_lncRNA.bed
 
 
 ### Proteins

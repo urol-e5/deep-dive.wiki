@@ -239,9 +239,9 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ### lncRNA
 
-   - `Pmea_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.fasta
+   - `Ptuh_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/refs/heads/main/F-Pmea/output/22-lncRNA-clean-up/Ptuh_lncRNA.fasta
 
-   - `Pmea-lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.bed
+   - `Ptuh-lncRNA.bed` - https://raw.githubusercontent.com/urol-e5/deep-dive/refs/heads/main/F-Pmea/output/22-lncRNA-clean-up/Ptuh_lncRNA.bed
 
 
 
